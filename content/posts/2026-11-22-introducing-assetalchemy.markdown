@@ -56,8 +56,8 @@ The repository includes tests against hand-computed examples and documented calc
 
 **Try it for yourself:** [**Explore Asset Alchemy**](https://assetalchemy.streamlit.app/) and either select "Explore demo" to experiment with a synthetic demo portfolio or upload your real portfolio and unlock deep analytical insights into your portfolio. 
 
-Asset Alchemy's source repository is private. To request access or discuss commercial licensing, [**please contact me**]({{< relref "/" >}}#contact) with your intended use. 
+Asset Alchemy's source repository is public only so that the application can run in the cloud. To discuss the implementation or commercial licensing, [**please contact me**]({{< relref "/" >}}#contact) with your intended use. 
 
-All rights reserved. Any commercial use of the application and any use of its source code require my prior written permission, even after repository access is granted.
+All rights reserved. Any commercial use of the application and any use of its source code require my prior written permission. Public access to the repository does not grant a licence.
 
 *Asset Alchemy is intended for analytical and educational purposes and does not constitute investment advice.*

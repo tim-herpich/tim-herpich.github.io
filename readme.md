@@ -185,7 +185,7 @@ Optional fields that are left out are not shown.
 | `category`, `status`, `version`, `release_date`, `license` | Optional details; the date is `YYYY-MM-DD` |
 | `application`, `application_invitation` | Optional live URL and the text that follows its link |
 | `source` | Optional public repository URL |
-| `access` | For private repositories instead of `source`: `description`, `contact` (e.g. `/#contact`) and `label` |
+| `access` | For all-rights-reserved projects instead of `source`: `description`, `contact` (e.g. `/#contact`) and `label` |
 | `post` | Optional related post as a Hugo content path |
 | `preview`, `logo` | Optional images with `src`, `alt`, `width` and `height` |
 
@@ -207,8 +207,8 @@ updates to the workflow's actions once a month.
 ## Software Licensing
 
 Software shown on the site is developed independently, with all rights reserved. Any commercial use of an
-application and any use of its source code require prior written permission from Tim Herpich, even after access
-to a repository has been granted. Keep each project's repository license consistent with the notice on the
+application and any use of its source code require prior written permission from Tim Herpich, even if the
+repository is public. Keep each project's repository license consistent with the notice on the
 website, and check functionality and licensing before publishing an entry.
 
 ## License

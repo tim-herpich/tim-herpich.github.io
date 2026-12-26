@@ -18,10 +18,10 @@ software:
     technologies: [Python, Streamlit, Pandas, NumPy, SciPy, Plotly]
     domains: [Portfolio Analytics, Investment Performance, Risk Management, Financial Software]
     access:
-      description: "The source repository is private. Interested in the implementation or a commercial use case? Contact me to discuss source-code access and licensing."
+      description: "The source repository is public only so that the application can run in the cloud. Interested in the implementation or a commercial use case? Contact me to discuss licensing."
       contact: "/#contact"
-      label: "Contact Me for Source Code Access"
-    license: "All rights reserved. Any commercial use of the application requires prior written permission from Tim Herpich. Any use of the source code also requires prior written permission, even after repository access has been granted."
+      label: "Contact Me About Licensing"
+    license: "All rights reserved. Any commercial use of the application requires prior written permission from Tim Herpich. Any use of the source code also requires prior written permission. Public access to the repository does not grant a licence."
     application: "https://assetalchemy.streamlit.app/"
     application_invitation: "and choose Explore demo to play with a synthetic portfolio or upload your real portfolio. Change the analysis period and explore its performance, risk, and allocation."
     post: "/posts/2026-11-22-introducing-assetalchemy.markdown"
