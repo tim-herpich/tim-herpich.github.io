@@ -161,16 +161,15 @@ cv:
 
     - group: "Quantitative Methods"
       items:
-        - Mean-Variance(-SCR) Optimization
         - Monte Carlo Simulation
         - Machine Learning
-        - Curve Extrapolation
         - Stochastic Modelling
         - Real-World Scenario Generation
         - Risk Capital Modelling
         - Credit Risk Modelling
         - Premium Pricing
         - Fixed-Income & Derivatives Pricing
+        - Portfolio Optimization
         - Model Validation
         - Performance & Risk Analytics
 
