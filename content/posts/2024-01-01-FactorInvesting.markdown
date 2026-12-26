@@ -3,6 +3,8 @@ title: "Beyond Beta: Hunting for the Perfect Portfolio"
 date: 2024-01-01
 lastmod: 2024-01-01
 author: "Tim Herpich"
+description: "How do you construct an optimal equity portfolio as a retail investor? This question has been subject of decades of capital market research and is still heavily debated. In this blog post, I briefly recapitulate the key findings of research and analyze the current status quo in a paper of mine."
+images: ["/assets/images/social/factor-investing.jpg"]
 categories: [Finance, Risk Management, Capital Market Research]
 tags: [Solvency II, risk]
 excerpt: "<div style='display: flex; align-items: center;'>

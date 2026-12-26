@@ -11,6 +11,7 @@ This website is a compact map of my work across consulting, risk & asset managem
 
 You can explore the main areas here:
 
+- [**CV**](/cv/)
 - [**Projects**](/projects/)
 - [**Publications**](/publications/)
 - [**Software**](/software/)

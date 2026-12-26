@@ -3,6 +3,8 @@ title: "(De-)Capitalisation of Export Credit Insurance Premiums"
 date: 2026-09-30
 lastmod: 2026-09-30
 author: "Tim Herpich"
+description: "A unified framework for premium-capital interactions: from capitalised premium surcharges to the decapitalisation of insured capital through premium refunds."
+images: ["/assets/images/social/serv-2026.jpg"]
 categories: [Finance, Risk Management]
 tags: [export credit insurance, premium capitalisation, pricing, risk, ECAs]
 excerpt: "<div style='display: flex; align-items: center;'>

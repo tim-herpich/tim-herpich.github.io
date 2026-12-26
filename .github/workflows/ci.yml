@@ -11,18 +11,49 @@ permissions:
   contents: read
 
 jobs:
+  # The branch rule for main requires a passing check named "build".
   build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.158.0"
+          hugo-version: "0.161.1"
           extended: true
 
       - name: Build site
-        run: hugo --gc --minify
+        run: hugo --gc --minify --panicOnWarning --printPathWarnings
+
+      - name: Check internal links
+        run: python3 scripts/check_links.py public
+
+      - name: Upload site
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    concurrency:
+      group: pages
+
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -2,6 +2,8 @@
 
 This repository hosts my personal website, built with **Hugo** and the **Blowfish** theme.
 
+Live site: <https://tim-herpich.github.io/>
+
 The site serves as a professional and academic landing page, combining biographical information with publications, talks, and blog-style content.
 
 ## Overview
@@ -32,13 +34,18 @@ Content is Markdown-driven and structured to be easy to maintain and extend over
 ├── layouts/               # Custom Hugo templates and partials
 ├── static/assets/         # Images, PDFs, and icons copied as-is
 ├── themes/blowfish/       # Vendored Blowfish theme
-├── .github/workflows/     # CI workflows
+├── scripts/               # Link check used by the CI
+├── .github/workflows/     # Build, check and deployment workflow
 └── readme.md              # Repository documentation
 ```
 
 ## Local Setup
 
-Install Hugo Extended, then start the local server:
+Install **Hugo Extended**, version **0.158.0 to 0.161.1**. This is the range the vendored
+Blowfish theme supports (see `themes/blowfish/config.toml`); newer Hugo releases may not work.
+The CI builds with 0.161.1. Installers for that version are on the
+[Hugo release page](https://github.com/gohugoio/hugo/releases/tag/v0.161.1). Check yours with
+`hugo version`, then start the local server:
 
 ```bash
 hugo server
@@ -50,10 +57,11 @@ The local site will be available at:
 http://localhost:1313
 ```
 
-To build the production site:
+To run the same build and link check as the CI (the check needs Python 3.11 or newer):
 
 ```bash
-hugo --gc --minify
+hugo --gc --minify --panicOnWarning --printPathWarnings
+python scripts/check_links.py public
 ```
 
 ## Content Management
@@ -73,50 +81,135 @@ hugo --gc --minify
 
 Existing content links use `/assets/...`; Hugo serves those files from `static/assets/...`.
 
+### Adding a blog post
+
+Create `content/posts/YYYY-MM-DD-ShortName.markdown` and write the text in Markdown below the front matter:
+
+```yaml
+---
+title: "Post title"
+date: 2026-12-26
+lastmod: 2026-12-26
+author: "Tim Herpich"
+description: "One or two sentences for the blog list, search engines and link previews."
+featureimage: "/assets/images/example.png"
+featureimagealt: "Description of the image"
+images: ["/assets/images/social/example.jpg"]
+categories: [Finance, Risk Management]
+tags: [Solvency II, risk]
+---
+```
+
+- The address is `/posts/<year>/<month>/<title>/`, taken from `date` and `title`. Set `slug` to choose the last part yourself.
+- `featureimage` is the thumbnail in the blog list and is optional.
+- `images` is the preview shown when the link is shared, ideally 1200 × 630 pixels. Without it, the
+  site-wide `social/default.jpg` is used. That image contains the headline from
+  `config/_default/languages.en.toml`, so replace it when the headline changes.
+- Posts with a future `date` are not published until the site is built on or after that date.
+
+### Adding a publication
+
+Create a file such as `content/publications/26Example.markdown`:
+
+```yaml
+---
+type: "Journals"
+title: "Publication title"
+authors: "Herpich T., and Esposito M."
+journal: "Physical Review E"
+year: 2026
+volume: 99
+article: "022135"
+link: "https://example.com/paper"
+preprint: "https://arxiv.org/abs/0000.00000"
+---
+```
+
+- `type` must be `Whitepapers`, `Journals`, `Theses` or `Other`. Any other value is missing from the "Type" view.
+- `volume`, `article`, `link`, `preprint`, `press` and `thesis` are optional; the last four are shown as links.
+- For a PDF hosted here, put it in `static/assets/publications/` and link to `/assets/publications/<file>.pdf`.
+
+### Adding a talk
+
+Put the slides in `static/assets/presentations/` and create a file such as `content/talks/26Example.markdown`:
+
+```yaml
+---
+type: "Conferences"
+title: "Talk title"
+location: "Event, city, country"
+year: 2026
+presentation: "/assets/presentations/26Example.pdf"
+---
+```
+
+`type` must be `Conferences` or `Online`. Any other value is missing from the "Type" view. `presentation` is optional.
+
+### Adding a consulting project
+
+Projects are entries in `content/projects/_index.md`. Add the project to `featured` (large cards) or
+`additional` (compact cards), and add a matching line to `timeline`, newest first:
+
+```yaml
+portfolio:
+  featured:
+    - title: "Project title"
+      role: "Project Lead"
+      industry: "Global Insurance Group"
+      icon: "shield"
+      summary: "One sentence on the project."
+      achievements:
+        - "What was delivered."
+      technologies:
+        - "Python"
+      competencies:
+        - Risk Modelling
+  timeline:
+    - year: "2026"
+      project: "Project title"
+      industry: "Global Insurance Group"
+```
+
+`icon` is the name of a file in `themes/blowfish/assets/icons/` without `.svg`. Describe clients
+generically and don't name them, because this site and repository are public.
+
 ### Adding software
 
-Append an entry to the `software` list in `content/software/_index.md`. Each entry uses
-`id` (a unique URL fragment), `title`, `subtitle`, `summary`, `description`,
-`technologies`, and `domains`. Optional fields are `category`, `status`, `version`, `release_date`
-(`YYYY-MM-DD`), `license`, `application` (live URL), `source` (verified public URL),
-and `post` (Hugo content path, resolved with `relref`). The application link appears
-in an invitation immediately after the summary; optional `application_invitation`
-provides the text following the link. For a private repository,
-omit `source` and add an `access` map with `description`, `contact` (for example
-`/#contact`), and `label` to render the source-access invitation and contact button.
-An optional `preview` map
-accepts `src`, descriptive `alt`, `width`, and `height` for a real application image.
-An optional `logo` map accepts the same fields for a compact mark next to the title.
-Keep supplied brand assets in `static/assets/images/`. Blog listing images use
-`featureimage`, with optional descriptive `featureimagealt` text.
-Omitted fields do not render. The list template and `software-item.html` partial
-reuse the existing collection styles, with additions in `assets/css/software.css`.
+Append an entry to the `software` list in `content/software/_index.md`, using Asset Alchemy as the example.
+Optional fields that are left out are not shown.
 
-Verify functionality and licensing before publishing an entry. Software is presented
-as independently developed, with all rights reserved. Asset Alchemy's entry and article
-invite readers to contact Tim Herpich for access to its private source repository.
-Any commercial use of the application and any use of its source code require his
-prior written permission, including after repository access has been granted.
-Repository access alone does not grant a license. Keep each project's repository license
-consistent with its website notice; this website does not update external repositories.
-Blog posts added under `content/posts/` appear automatically in the archive, search,
-feeds, taxonomy pages, and sitemap, using the existing dated permalink convention.
+| Field | Content |
+| --- | --- |
+| `id`, `title`, `subtitle`, `summary`, `description` | Always provide; `id` is a unique URL fragment |
+| `technologies`, `domains` | Always provide, as lists |
+| `category`, `status`, `version`, `release_date`, `license` | Optional details; the date is `YYYY-MM-DD` |
+| `application`, `application_invitation` | Optional live URL and the text that follows its link |
+| `source` | Optional public repository URL |
+| `access` | For private repositories instead of `source`: `description`, `contact` (e.g. `/#contact`) and `label` |
+| `post` | Optional related post as a Hugo content path |
+| `preview`, `logo` | Optional images with `src`, `alt`, `width` and `height` |
 
-## Continuous Integration
+## Continuous Integration and Deployment
 
-CI workflow: `.github/workflows/ci.yml`
+`.github/workflows/ci.yml` runs on pull requests to `main`, pushes to `main` and manual starts.
 
-Runs on:
+1. **Build:** builds the site with Hugo and fails on errors and warnings.
+2. **Link check:** `scripts/check_links.py` fails if an internal link, image, PDF or anchor doesn't exist.
+   External links are not checked.
+3. **Deploy:** on `main` only, and only if the first two steps pass, publishes the site to GitHub Pages.
 
-- `push` to `main`
-- `pull_request` targeting `main`
-- manual trigger (`workflow_dispatch`)
+`main` only accepts squash-merged pull requests with a passing `build` check. To publish a change, push a
+branch, open a pull request and merge it; the site updates shortly afterwards.
 
-What it does:
+The deployment requires **Settings → Pages → Source** to be set to **GitHub Actions**. Dependabot proposes
+updates to the workflow's actions once a month.
 
-- Checks out the repository
-- Installs Hugo Extended
-- Builds the site with `hugo --gc --minify`
+## Software Licensing
+
+Software shown on the site is developed independently, with all rights reserved. Any commercial use of an
+application and any use of its source code require prior written permission from Tim Herpich, even after access
+to a repository has been granted. Keep each project's repository license consistent with the notice on the
+website, and check functionality and licensing before publishing an entry.
 
 ## License
 

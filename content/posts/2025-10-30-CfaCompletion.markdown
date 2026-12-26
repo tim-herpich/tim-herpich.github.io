@@ -3,6 +3,8 @@ title: "My CFA Journey: From Curiosity to Charterholder"
 date: 2025-10-30
 lastmod: 2025-10-30
 author: "Tim Herpich"
+description: "A reflection on my path through the CFA Program — from curiosity to the final exam, and what I learned along the way."
+images: ["/assets/images/social/cfa.jpg"]
 categories: [Finance, Personal Growth]
 tags: [CFA, learning, career, finance, achievement]
 excerpt: "<div style='display: flex; align-items: center;'>

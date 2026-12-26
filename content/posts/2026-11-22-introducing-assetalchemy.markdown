@@ -4,6 +4,7 @@ slug: "introducing-assetalchemy"
 date: 2026-11-22
 lastmod: 2026-11-22
 author: "Tim Herpich"
+images: ["/assets/images/social/asset-alchemy.jpg"]
 featureimage: "/assets/images/asset_alchemy.png"
 featureimagealt: "Asset Alchemy logo"
 description: "Building a Python and Streamlit application for investment performance, portfolio risk, and allocation analysis."

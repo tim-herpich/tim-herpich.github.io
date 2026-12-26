@@ -3,6 +3,8 @@ title: "MBA: Lessons Beyond the Books"
 date: 2024-08-20
 lastmod: 2024-08-20
 author: "Tim Herpich"
+description: "I successfully completed an MBA program at Mannheim Business School. In this blog post, I briefly reflect on that two-year journey."
+images: ["/assets/images/social/mba.jpg"]
 categories: [Finance, Risk Management, Marketing]
 tags: [risk, marketing, emobility, MBA]
 excerpt: "<div style='display: flex; align-items: center;'>
