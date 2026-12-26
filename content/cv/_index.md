@@ -212,8 +212,4 @@ cv:
         - SQLite
         - Dynamics 365 Business Central
 
-    - group: "Languages"
-      items:
-        - German (native)
-        - English (business fluent, C1)
 ---
