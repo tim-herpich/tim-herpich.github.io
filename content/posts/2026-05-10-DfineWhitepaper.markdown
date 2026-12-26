@@ -3,6 +3,8 @@ title: "Solvency II Review: Rethinking Long-Term Guarantees"
 date: 2026-02-10
 lastmod: 2026-02-10
 author: "Tim Herpich"
+description: "A quantitative look at the new Solvency II LTG measures — and what they imply for valuation and implementation."
+images: ["/assets/images/social/solvency-ii-review.jpg"]
 categories: [Finance, Risk Management]
 tags: [Solvency II, LTG, extrapolation, volatility adjustment, insurance]
 excerpt: "<div style='display: flex; align-items: center;'>

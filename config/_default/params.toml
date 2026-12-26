@@ -4,6 +4,8 @@ autoSwitchAppearance = true
 enableSearch = true
 enableCodeCopy = false
 mainSections = ["posts"]
+# Link preview image for pages that do not set their own "images".
+images = ["/assets/images/social/default.jpg"]
 
 [header]
 layout = "basic"

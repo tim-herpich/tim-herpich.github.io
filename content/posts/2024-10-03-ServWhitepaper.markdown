@@ -3,6 +3,8 @@ title: "Dealing with the Non-Marketable: Export Credit Insurances"
 date: 2024-10-03
 lastmod: 2024-10-03
 author: "Tim Herpich"
+description: "How do you price export credit insurance modifications? Learn more about a unified framework we introduced for the pricing of export credit insurance modifications."
+images: ["/assets/images/social/serv-2024.jpg"]
 categories: [Finance, Risk Management]
 tags: [export credit insurance, pricing, risk, ECAs]
 excerpt: "<div style='display: flex; align-items: center;'>

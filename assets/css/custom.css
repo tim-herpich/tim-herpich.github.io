@@ -4,7 +4,7 @@
   --site-soft: rgb(248 250 252);
   --site-panel: rgba(255, 255, 255, 0.88);
   --site-border: rgba(100, 116, 139, 0.22);
-  --site-accent: rgb(8 145 178);
+  --site-accent: rgb(14 116 144);
   --site-accent-strong: rgb(15 118 110);
   --site-warm: rgb(180 83 9);
 }
@@ -23,7 +23,7 @@
 body {
   background-image:
     linear-gradient(rgba(248, 250, 252, 0.8), rgba(248, 250, 252, 0.8)),
-    url('/assets/images/background_white.jpg');
+    url('/assets/images/background_white.webp');
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -278,8 +278,9 @@ html.dark body {
   transition: border-color 0.18s ease, background 0.18s ease, color 0.18s ease, transform 0.18s ease;
 }
 
-.home-profile-copy>ul:first-of-type li {
-  flex: 1 1 10rem;
+.home-profile-copy>ul:first-of-type {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .home-profile-copy>ul:not(:first-of-type) a {
@@ -342,6 +343,10 @@ html.dark body {
 
   .home-profile-copy {
     border-radius: 1.15rem;
+  }
+
+  .home-profile-copy>ul:first-of-type {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
