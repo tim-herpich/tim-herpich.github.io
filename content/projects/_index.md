@@ -15,12 +15,13 @@ portfolio:
       icon: "shield"
       summary: "Led the delivery of an enterprise pricing and credit risk .NET application for business-critical export credit insurance decisions."
       achievements:
-        - "Led a cross-functional six-person team across business and technology streams."
+        - "Led a cross-functional team of more than ten across business and technology streams."
         - "Managed project planning, budget forecasting, budget controlling and resource allocation."
-        - "Extended an existing C#/.NET 8 pricing engine."
-        - "Contributed to a new pricing and credit risk framework."
-        - "Designed REST APIs and integration patterns."
-        - "Integrated the application with a Microsoft Dynamics 365 Business Central platform."
+        - "Developed the methodology underlying the new pricing and credit risk framework."
+        - "Extended an existing C#/.NET 8 pricing engine with the new framework and the modelling of credit risk exposure and risk limits."
+        - "Developed the risk analysis module of the client's Microsoft Dynamics 365 Business Central platform."
+        - "Connected risk analysis, underwriting and portfolio management in one end-to-end workflow and took the solution live."
+        - "Designed REST APIs connecting the calculation engine with Business Central."
       technologies:
         - "C#"
         - ".NET 8"
@@ -33,7 +34,7 @@ portfolio:
       competencies:
         - Team Leadership
         - Project Planning
-        - Quantiative Modelling
+        - Quantitative Modelling
         - OECD export regulation
         - Engineering
 
@@ -44,6 +45,7 @@ portfolio:
       summary: "Designed and delivered an analytical application for portfolio optimization, capital-aware decision support and management demonstrations."
       achievements:
         - "Led a cross-functional ten-person team across business and technology streams."
+        - "Built a proof of concept to validate the technology stack and solution architecture."
         - "Designed a Streamlit application for insurance portfolio optimization."
         - "Implemented mean-variance and capital-aware optimization."
         - "Introduced Monte Carlo stabilization."
@@ -61,7 +63,7 @@ portfolio:
       competencies:
         - Team Leadership
         - Quantitative Modelling
-        - Solvency II & ICS
+        - Solvency UK & Korean ICS
         - Portfolio Optimization
         - Software Engineering
 
@@ -102,6 +104,20 @@ portfolio:
         - Regulatory Change
         - Insurance Risk
 
+    - title: "Solvency II Taxonomy 2.8.2 Rollout"
+      role: "Project Lead"
+      industry: "Global Insurance Group"
+      summary: "Led the introduction of the Solvency II Taxonomy 2.8.2, translating new Data Point Model requirements and validation rules into technical specifications and building Python tools that automate the selection and aggregation of risk metrics for Quantitative Reporting Templates."
+      technologies:
+        - "Python"
+        - "Data Point Model"
+        - "QRTs"
+      competencies:
+        - Project Leadership
+        - Regulatory Reporting
+        - Solvency II
+        - Risk Data Automation
+
     - title: "Pricing Engine for Export Credit Insurance"
       role: "Project Lead"
       industry: "Export Credit Agency"
@@ -117,6 +133,20 @@ portfolio:
         - OECD export regulation 
         - Credit Risk
         - Software Engineering
+
+    - title: "Real-World Scenario Generation and Exposure Forecasting"
+      role: "Quantitative Risk Consultant"
+      industry: "Global Reinsurance Group"
+      summary: "Introduced the Cholesky decomposition into real-world scenario generation, revalidated a dynamic volatility adjustment and developed a Python-based machine learning model for forecasting financial exposures."
+      technologies:
+        - "Python"
+        - "Machine Learning"
+        - "Cholesky Decomposition"
+      competencies:
+        - Scenario Generation
+        - Exposure Forecasting
+        - Internal Models
+        - Model Validation
 
     - title: "Interest-Rate and Inflation Extrapolation"
       role: "Quantitative Risk Consultant"
@@ -142,6 +172,19 @@ portfolio:
       competencies:
         - Model Validation
         - Regulatory Analytics
+        - Stakeholder Management
+
+    - title: "Risk Capital and Own Funds Projection"
+      role: "Quantitative Risk Consultant"
+      industry: "Global Insurance Group"
+      summary: "Projected future solvency capital requirements and own funds under different scenarios, extended the tools aggregating financial data from the group's legal entities and coordinated between risk and accounting functions."
+      technologies:
+        - "Solvency II"
+        - "Scenario Analysis"
+        - "Data Aggregation"
+      competencies:
+        - Capital Planning
+        - Risk Capital
         - Stakeholder Management
 
     - title: "Internal Risk Model and Solvency II Support"
@@ -185,16 +228,28 @@ portfolio:
       project: "Insurance Portfolio Optimization Application"
       industry: "Global Private Market Firm"
     - year: "2025"
+      project: "Solvency II Return-on-Equity Application"
+      industry: "Global Insurance Group"
+    - year: "2025"
       project: "Solvency II Review Quantitative Impact Analysis"
       industry: "European Insurance Market"
     - year: "2024"
-      project: "Solvency II Return-on-Equity Application"
+      project: "Solvency II Taxonomy 2.8.2 Rollout"
       industry: "Global Insurance Group"
     - year: "2023"
       project: "Export Credit Insurance Pricing"
       industry: "Export Credit Agency"
     - year: "2022"
+      project: "Real-World Scenario Generation and Exposure Forecasting"
+      industry: "Global Reinsurance Group"
+    - year: "2022"
+      project: "Interest-Rate and Inflation Extrapolation"
+      industry: "Global Insurance Group"
+    - year: "2022"
       project: "Dynamic Volatility Adjustment Revalidation"
+      industry: "Global Insurance Group"
+    - year: "2021"
+      project: "Risk Capital and Own Funds Projection"
       industry: "Global Insurance Group"
     - year: "2021"
       project: "Internal Risk Model and Solvency II Support"
