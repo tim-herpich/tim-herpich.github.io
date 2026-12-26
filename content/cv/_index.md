@@ -165,6 +165,14 @@ cv:
         - Monte Carlo Simulation
         - Machine Learning
         - Curve Extrapolation
+        - Stochastic Modelling
+        - Real-World Scenario Generation
+        - Risk Capital Modelling
+        - Credit Risk Modelling
+        - Premium Pricing
+        - Fixed-Income & Derivatives Pricing
+        - Model Validation
+        - Performance & Risk Analytics
 
     - group: "Project & Delivery"
       items:
