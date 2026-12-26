@@ -44,7 +44,7 @@ portfolio:
       icon: "list-check"
       summary: "Designed and delivered an analytical application for portfolio optimization, capital-aware decision support and management demonstrations."
       achievements:
-        - "Led a cross-functional ten-person team across business and technology streams."
+        - "Led a cross-functional team of more than ten across business and technology streams."
         - "Built a proof of concept to validate the technology stack and solution architecture."
         - "Designed a Streamlit application for insurance portfolio optimization."
         - "Implemented mean-variance and capital-aware optimization."
