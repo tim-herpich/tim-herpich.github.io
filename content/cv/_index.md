@@ -9,9 +9,9 @@ cv:
     subtitle: |-
       My professional profile combines extensive experience in financial services consulting with a strong academic foundation in theoretical physics and business.
 
-      Currently, I am a manager in financial services with a strong quantitative and technical background, working in the Zurich office of a [**European consulting boutique**](https://www.d-fine.com/en/locations/switzerland/). I consult on risk, insurance and asset management topics where analytical modelling, regulatory expertise and software engineering intersect. My work focuses on translating regulatory and business requirements into practical, data-driven solutions that strengthen risk frameworks and investment processes.
+      Currently, I am a manager in financial services with a strong quantitative and technical background, working in the Zurich office of a [**European consulting boutique**](https://www.d-fine.com/en/locations/switzerland/). With more than six years of project experience, I consult on risk, insurance and asset management topics where analytical modelling, regulatory expertise and software engineering intersect. My work focuses on translating regulatory and business requirements into practical, data-driven solutions that strengthen risk frameworks and investment processes. I lead project delivery with agile, cross-functional teams of more than ten members.
 
-      Before moving into consulting, I built my career in academic research, developing expertise in statistical physics, computational modelling and numerical simulation. I obtained a PhD in Statistical Physics within an internationally leading research group, where my research focused on nonequilibrium thermodynamics and Monte Carlo simulations under the supervision of [**Prof. M. Esposito**](https://sites.google.com/site/massimilianoespositogennaro/home). I also earned an MBA from [**Mannheim Business School**](https://www.mannheim-business-school.com/) where my studies strengthening my foundation in business administration, strategy, leadership and applied management topics. As a CFA Charterholder and active member of [**CFA Society Switzerland**](https://cfasocietyswitzerland.org/), I complement this interdisciplinary background with a broad understanding of investment analysis, financial markets, asset valuation, and portfolio and risk management.
+      Before moving into consulting, I built my career in academic research, developing expertise in statistical physics, computational modelling and numerical simulation. I obtained a PhD in Statistical Physics within an internationally leading research group, where my research focused on nonequilibrium thermodynamics and Monte Carlo simulations under the supervision of [**Prof. M. Esposito**](https://sites.google.com/site/massimilianoespositogennaro/home). I also earned an MBA from [**Mannheim Business School**](https://www.mannheim-business-school.com/) where my studies strengthened my foundation in business administration, strategy, leadership and applied management topics. As a CFA Charterholder and active member of [**CFA Society Switzerland**](https://cfasocietyswitzerland.org/), I complement this interdisciplinary background with a broad understanding of investment analysis, financial markets, asset valuation, and portfolio and risk management.
 
   timeline:
     - period: "07/2025 - Present"
@@ -57,7 +57,7 @@ cv:
       title: "MBA, Business Administration"
       organization: "Mannheim Business School"
       category: "Education"
-      summary: "Graduated with highest honors (GPA: 1.2). Thesis: Development of an Innovative Strategy to Leverage Marketing Potentials on Ionity Charging Locations."
+      summary: "Graduated with highest honors, ranking first among peers (GPA: 1.2). Thesis: Development of an Innovative Strategy to Leverage Marketing Potentials on Ionity Charging Locations."
       tags:
         - MBA
         - Strategy
@@ -68,7 +68,7 @@ cv:
       title: "PhD, Statistical Physics"
       organization: "University of Luxembourg"
       category: "Education"
-      summary: "Doctoral research on nonequilibrium thermodynamics, stochastic thermodynamics and Monte Carlo simulations. Thesis: Collective Effects in Stochastic Thermodynamics."
+      summary: "Doctoral research on nonequilibrium thermodynamics, stochastic thermodynamics and Monte Carlo simulations. Published six papers, five as first author, including one in Physical Review X. Gave eleven conference talks and taught thermodynamics and statistical physics. Thesis: Collective Effects in Stochastic Thermodynamics."
       thesis: "https://orbilu.uni.lu/handle/10993/42843"
       tags:
         - PhD
@@ -153,8 +153,25 @@ cv:
         - Insurance
         - Asset Management
         - Solvency II
+        - Solvency UK
+        - K-ICS
+        - ORSA
         - DORA
         - OECD Export Credit Risk Framework
+
+    - group: "Quantitative Methods"
+      items:
+        - Monte Carlo Simulation
+        - Machine Learning
+        - Stochastic Modelling
+        - Real-World Scenario Generation
+        - Risk Capital Modelling
+        - Credit Risk Modelling
+        - Premium Pricing
+        - Fixed-Income & Derivatives Pricing
+        - Portfolio Optimization
+        - Model Validation
+        - Performance & Risk Analytics
 
     - group: "Project & Delivery"
       items:
@@ -169,15 +186,20 @@ cv:
       items:
         - Python
         - C#
+        - .NET / ASP.NET Core
         - C/C++
         - Java
+        - JavaScript
+        - HTML/CSS
         - R
         - VBA
+        - AL
         - SQL
         - REST APIs
         - Swagger
         - CI/CD
         - Docker
+        - Kubernetes
         - Git
 
     - group: "Tools & Platforms"
@@ -189,4 +211,12 @@ cv:
         - GitLab CI
         - DevOps
         - AWS
+        - Azure
+        - Linux
+        - Streamlit
+        - PostgreSQL
+        - Oracle
+        - SQLite
+        - Dynamics 365 Business Central
+
 ---
