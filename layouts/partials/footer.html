@@ -40,10 +40,18 @@
             {{ . | markdownify }}
             {{- else }}
             &copy;
-            {{ now.Format "2006" }}
+            <span id="copyright-year">{{ now.Format "2006" }}</span>
             {{ .Site.Params.Author.name | markdownify }}
             {{- end }}
         </p>
+        {{/* The built year stays fixed until the next deploy, so the browser moves it forward. */}}
+        <script>
+            (() => {
+                const year = document.getElementById("copyright-year");
+                const currentYear = new Date().getFullYear();
+                if (year && currentYear > Number(year.textContent)) year.textContent = currentYear;
+            })();
+        </script>
         {{ end }}
 
         {{/* Theme attribution */}}
