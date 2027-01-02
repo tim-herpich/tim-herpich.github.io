@@ -28,6 +28,11 @@ software:
   - id: "value-at-risk-arena"
     title: "Value-at-Risk Arena"
     category: "Market Risk"
+    logo:
+      src: "/assets/images/value-at-risk-arena-logo-mark.svg"
+      alt: "Value-at-Risk Arena logo"
+      width: 40
+      height: 40
     subtitle: "An AI Forecasting Model Against Classical Risk Models"
     summary: "Value-at-Risk Arena tests whether a pre-trained AI model can forecast market risk better than classical models. It compares Chronos-3, an open time-series model by Amazon, with historical simulation, GARCH, and filtered historical simulation on real ECB exchange rates since 2015."
     description: "An independent software project covering one-day Value-at-Risk for four currencies, with formal backtests and a separate test on data the AI model cannot have seen. The result so far: at 95% confidence, the AI model's forecast accuracy is not clearly different from that of the GARCH-based models. At 99%, it is too cautious and significantly less accurate than they are."
