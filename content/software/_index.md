@@ -42,4 +42,5 @@ software:
     source: "https://github.com/tim-herpich/ValueAtRiskArena"
     application: "https://valueatriskarena.streamlit.app/"
     application_invitation: "and choose a test period and a confidence level to see which model wins. Then compare the daily forecasts and backtests for each currency."
+    post: "/posts/2027-01-02-introducing-value-at-risk-arena.markdown"
 ---
